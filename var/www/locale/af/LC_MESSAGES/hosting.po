@@ -8,14 +8,16 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-01-30 17:36+0100\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-11-30 21:46+0000\n"
+"Last-Translator: Weblate Admin <daniel@danwin1210.de>\n"
+"Language-Team: Afrikaans <https://weblate.danwin1210.de/projects/DanWin/"
+"hosting/af/>\n"
 "Language: af\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: var/www/find_old.php:12 var/www/find_old.php:28 var/www/find_old.php:44
 #: var/www/cron.php:29 var/www/cron.php:55 var/www/cron.php:98
@@ -24,50 +26,50 @@ msgstr ""
 #: var/www/common.php:653 var/www/common.php:971 var/www/common.php:1014
 #, php-format
 msgid "ERROR: Account %s looks strange"
-msgstr ""
+msgstr "FOUT: Rekening %s lyk vreemd"
 
 #: var/www/cron.php:33
 #, php-format
 msgid "ERROR: Account %s already exists"
-msgstr ""
+msgstr "FOUT: Rekening %s bestaan reeds"
 
 #: var/www/html/index.php:4 var/www/common.php:1056
 msgid "Info"
-msgstr ""
+msgstr "Inligting"
 
 #: var/www/html/index.php:6
 msgid "Hosting - Info"
-msgstr ""
+msgstr "Webgasheer - Inligting"
 
 #: var/www/html/index.php:8
 msgid "Here you can get yourself a free web hosting account on my server."
-msgstr ""
+msgstr "Hier kan jy vir jou ’n gratis webgasheerrekening op my bediener kry."
 
 #: var/www/html/index.php:9
 msgid "What you get:"
-msgstr ""
+msgstr "Wat jy kry:"
 
 #: var/www/html/index.php:11
 msgid "Completely free anonymous Tor and clearnet web hosting"
-msgstr ""
+msgstr "Heeltemal gratis anonieme Tor- en clearnet-webhosting"
 
 #: var/www/html/index.php:12
 #, php-format
 msgid "Choose between PHP %s or no PHP support"
-msgstr ""
+msgstr "Kies tussen PHP %s of geen PHP-ondersteuning"
 
 #: var/www/html/index.php:13
 msgid "Nginx Webserver"
-msgstr ""
+msgstr "Nginx-webbediener"
 
 #: var/www/html/index.php:14
 msgid "SQLite support"
-msgstr ""
+msgstr "SQLite-ondersteuning"
 
 #: var/www/html/index.php:15
 #, php-format
 msgid "Up to %d MariaDB (MySQL) databases"
-msgstr ""
+msgstr "Tot %d MariaDB (MySQL)-databasisse"
 
 #: var/www/html/index.php:16
 msgid ""
@@ -75,26 +77,29 @@ msgid ""
 "adminer/\" target=\"_blank\">Adminer</a> for web based database "
 "administration"
 msgstr ""
+"<a href=\"/phpmyadmin/\" target=\"_blank\">PHPMyAdmin</a> en <a href=\"/"
+"adminer/\" target=\"_blank\">Adminer</a> vir webgebaseerde "
+"databasisadministrasie"
 
 #: var/www/html/index.php:17
 msgid "Web-based file manager"
-msgstr ""
+msgstr "Webgebaseerde lêerbestuurder"
 
 #: var/www/html/index.php:18
 msgid "SFTP access"
-msgstr ""
+msgstr "SFTP-toegang"
 
 #: var/www/html/index.php:19
 msgid "command line access to shell via SSH"
-msgstr ""
+msgstr "opdragreëltoegang tot die dop via SSH"
 
 #: var/www/html/index.php:20
 msgid "1GB disk quota and a maximum of 100.000 files"
-msgstr ""
+msgstr "1GB-skyfkwota en ’n maksimum van 100.000 lêers"
 
 #: var/www/html/index.php:20
 msgid " - upgradable"
-msgstr ""
+msgstr " - opgradeerbaar"
 
 #: var/www/html/index.php:21
 #, php-format
@@ -102,29 +107,33 @@ msgid ""
 "mail() can send e-mails from your_system_account@%1$s "
 "(your_system_account@%2$s for clearnet)"
 msgstr ""
+"mail() kan e-posse stuur vanaf your_system_account@%1$s "
+"(your_system_account@%2$s vir clearnet)"
 
 #: var/www/html/index.php:22
 msgid "Webmail and IMAP, POP3 and SMTP access to your mail account"
-msgstr ""
+msgstr "Webpos- en IMAP-, POP3- en SMTP-toegang tot jou e-posrekening"
 
 #: var/www/html/index.php:23
 msgid "Your own .onion domains"
-msgstr ""
+msgstr "Jou eie .onion-domeine"
 
 #: var/www/html/index.php:24
 #, php-format
 msgid "Clearnet domains or a free subdomain of %s"
-msgstr ""
+msgstr "Clearnet-domeine of ’n gratis subdomein van %s"
 
 #: var/www/html/index.php:25
 msgid ""
 "Empty/Unused accounts will be automatically deleted after a month of "
 "inactivity"
 msgstr ""
+"Leë/ongebruikte rekeninge word outomaties geskrap ná ’n maand van "
+"onaktiwiteit"
 
 #: var/www/html/index.php:26
 msgid "PGP based Two-Factor Authentication (2FA)"
-msgstr ""
+msgstr "PGP-gebaseerde tweefaktor-verifikasie (2FA)"
 
 #: var/www/html/index.php:27
 #, php-format
@@ -132,197 +141,215 @@ msgid ""
 "There is a missing feature, or you need a special configuration? Just <a "
 "href=\"%s\">contact me</a> and I'll see what I can do."
 msgstr ""
+"Is daar ’n ontbrekende funksie, of het jy ’n spesiale konfigurasie nodig? "
+"Kontak my gerus<a href=\"%s\">kontak my</a> en ek sal kyk wat ek kan doen."
 
 #: var/www/html/index.php:28
 msgid "More to come…"
-msgstr ""
+msgstr "Meer binnekort…"
 
 #: var/www/html/index.php:30
 msgid "Rules"
-msgstr ""
+msgstr "Reëls"
 
 #: var/www/html/index.php:32
 msgid "No child pornography!"
-msgstr ""
+msgstr "Geen kinderpornografie!"
 
 #: var/www/html/index.php:33
 msgid "No terroristic propaganda!"
-msgstr ""
+msgstr "Geen terroristepropaganda!"
 
 #: var/www/html/index.php:34
 msgid "No illegal content according to German law!"
-msgstr ""
+msgstr "Geen onwettige inhoud volgens Duitse wetgewing!"
 
 #: var/www/html/index.php:35
 msgid "No malware! (e.g. botnets)"
-msgstr ""
+msgstr "Geen wanware! (bv. botnets)"
 
 #: var/www/html/index.php:36
 msgid "No phishing, scams or spam!"
-msgstr ""
+msgstr "Geen uitvissing, bedrog of gemorspos!"
 
 #: var/www/html/index.php:37
 msgid "No mining without explicit user permission! (e.g. using coinhive)"
 msgstr ""
+"Geen ontginning sonder die gebruiker se uitdruklike toestemming nie! (bv. "
+"met coinhive)"
 
 #: var/www/html/index.php:38
 msgid ""
 "No shops, markets or any other sites dedicated to making money! (This is a "
 "FREE hosting!)"
 msgstr ""
+"Geen winkels, markte of enige ander webwerwe wat daarop gemik is om geld te "
+"maak nie! (Dit is GRATIS huisvesting!)"
 
 #: var/www/html/index.php:39
 msgid ""
 "No proxy scripts! (You are already using Tor and this will just burden the "
 "network)"
 msgstr ""
+"Geen instaanbedienerskripte nie! (Jy gebruik reeds Tor en dit sal net die "
+"netwerk belas)"
 
 #: var/www/html/index.php:40
 msgid "No IP logger or similar de-anonymizer sites!"
-msgstr ""
+msgstr "Geen IP-logger- of soortgelyke de-anonimiseringswebwerwe!"
 
 #: var/www/html/index.php:41
 msgid ""
 "I preserve the right to delete any site for violating these rules and adding "
 "new rules at any time."
 msgstr ""
+"Ek behou die reg voor om enige webwerf te skrap indien hierdie reëls oortree "
+"word, en om enige tyd nuwe reëls by te voeg."
 
 #: var/www/html/index.php:42
 msgid ""
 "Should you not honor these rules, I will (have to) work together with Law "
 "Enforcement!"
 msgstr ""
+"As jy nie hierdie reëls nakom nie, sal ek (moet) met wetstoepassers saamwerk!"
 
 #: var/www/html/list.php:5 var/www/common.php:1059
 msgid "List of hosted sites"
-msgstr ""
+msgstr "Lys van gehuisveste webwerwe"
 
 #: var/www/html/list.php:7
 msgid "Hosting - List of hosted sites"
-msgstr ""
+msgstr "Gasheerdiens - Lys van gehuisveste webwerwe"
 
 #: var/www/html/list.php:14
 #, php-format
 msgid "Here is a list of %1$d public hosted sites (%2$d sites hidden):"
 msgstr ""
+"Hier is ’n lys van %1$d publiek gehuisveste webwerwe (%2$d webwerwe versteek)"
+":"
 
 #: var/www/html/list.php:16 var/www/html/admin.php:50
 msgid "Onion link"
-msgstr ""
+msgstr "Onion-skakel"
 
 #: var/www/html/coinpayments_ipn.php:5
 msgid "Upgrades disabled"
-msgstr ""
+msgstr "Opgraderings gedeaktiveer"
 
 #: var/www/html/coinpayments_ipn.php:8
 msgid "CoinPayments disabled"
-msgstr ""
+msgstr "CoinPayments gedeaktiveer"
 
 #: var/www/html/coinpayments_ipn.php:11
 msgid "No HMAC signature sent"
-msgstr ""
+msgstr "Geen HMAC-handtekening gestuur nie"
 
 #: var/www/html/coinpayments_ipn.php:15
 msgid "No Merchant ID passed"
-msgstr ""
+msgstr "Geen Merchant ID deurgegee nie"
 
 #: var/www/html/coinpayments_ipn.php:18
 msgid "Invalid Merchant ID"
-msgstr ""
+msgstr "Ongeldige Merchant ID"
 
 #: var/www/html/coinpayments_ipn.php:22
 msgid "Error reading POST data"
-msgstr ""
+msgstr "Fout met die lees van POST-data"
 
 #: var/www/html/coinpayments_ipn.php:26
 msgid "HMAC signature does not match"
-msgstr ""
+msgstr "HMAC-handtekening stem nie ooreen nie"
 
 #: var/www/html/upgrade.php:13
 msgid "Hosting - Upgrade account"
-msgstr ""
+msgstr "Hosting - Gradeer rekening op"
 
 #: var/www/html/upgrade.php:17
 msgid "An error occurred talking to coinpayments"
-msgstr ""
+msgstr "Fout het voorgekom tydens kommunikasie met coinpayments"
 
 #: var/www/html/upgrade.php:22
 msgid "Desired upgrade"
-msgstr ""
+msgstr "Gewenste opgradering"
 
 #: var/www/html/upgrade.php:34
 msgid "Desired payment currency"
-msgstr ""
+msgstr "Gewenste betaalgeldeenheid"
 
 #: var/www/html/upgrade.php:45
 msgid "Pay now"
-msgstr ""
+msgstr "Betaal nou"
 
 #: var/www/html/upgrade.php:52
 msgid "Sorry, looks like you didn't select a valid upgrade."
-msgstr ""
+msgstr "Jammer, dit lyk asof jy nie ’n geldige opgradering gekies het nie."
 
 #: var/www/html/upgrade.php:54
 msgid "Sorry, looks like you didn't select a valid payment currency."
 msgstr ""
+"Jammer, dit lyk asof jy nie ’n geldige betaalgeldeenheid gekies het nie."
 
 #: var/www/html/upgrade.php:59
 msgid "An error occurred creating the transaction, please try again"
 msgstr ""
+"’n Fout het voorgekom tydens die skep van die transaksie, probeer asseblief "
+"weer"
 
 #: var/www/html/upgrade.php:61
 #, php-format
 msgid "Please pay %1$s to %2$s"
-msgstr ""
+msgstr "Betaal asseblief %1$s aan %2$s"
 
 #: var/www/html/upgrade.php:62
 msgid "QR Code"
-msgstr ""
+msgstr "QR-kode"
 
 #: var/www/html/upgrade.php:63
 msgid ""
 "Once paid, it can take a while until the upgrade is applied to your account. "
 "Usually within an hour."
 msgstr ""
+"Sodra betaal is, kan dit ’n rukkie duur voordat die opgradering op jou "
+"rekening toegepas word. Gewoonlik binne ’n uur."
 
 #: var/www/html/upgrade.php:68 var/www/html/files.php:357
 #: var/www/html/password.php:64 var/www/html/pgp.php:79
 msgid "Go back to dashboard"
-msgstr ""
+msgstr "Gaan terug na die kontroleskerm"
 
 #: var/www/html/files.php:12
 msgid "No Connection to SFTP server!"
-msgstr ""
+msgstr "Geen verbinding met SFTP-bediener nie!"
 
 #: var/www/html/files.php:267
 #, php-format
 msgid "FileManager - Index of %s"
-msgstr ""
+msgstr "Lêerbestuurder - Indeks van %s"
 
 #: var/www/html/files.php:270
 #, php-format
 msgid "Index of %s"
-msgstr ""
+msgstr "Indeks van %s"
 
 #: var/www/html/files.php:272
 msgid "Upload up to 1GB and up to 100 files at once"
-msgstr ""
+msgstr "Laai tot 1 GB en tot 100 lêers op 'n slag"
 
 #: var/www/html/files.php:272
 msgid "Upload"
-msgstr ""
+msgstr "Laai op"
 
 #: var/www/html/files.php:291
 msgid "Create directory"
-msgstr ""
+msgstr "Skep gids"
 
 #: var/www/html/files.php:292
 msgid "Create file"
-msgstr ""
+msgstr "Skep lêer"
 
 #: var/www/html/files.php:293
 msgid "Filename"
-msgstr ""
+msgstr "Lêernaam"
 
 #: var/www/html/files.php:295 var/www/html/files.php:315
 #: var/www/html/admin.php:71 var/www/html/admin.php:91
@@ -330,346 +357,360 @@ msgstr ""
 #: var/www/html/home.php:201 var/www/html/home.php:240
 #: var/www/html/home.php:269
 msgid "Delete"
-msgstr ""
+msgstr "Verwyder"
 
 #: var/www/html/files.php:296 var/www/html/files.php:316
 #: var/www/html/files.php:390
 msgid "Rename"
-msgstr ""
+msgstr "Hernoem"
 
 #: var/www/html/files.php:297 var/www/html/files.php:317
 #: var/www/html/admin.php:71
 msgid "Edit"
-msgstr ""
+msgstr "Wysig"
 
 #: var/www/html/files.php:298 var/www/html/files.php:318
 msgid "Unzip"
-msgstr ""
+msgstr "Pak uit"
 
 #: var/www/html/files.php:301
 msgid "File"
-msgstr ""
+msgstr "Lêer"
 
 #: var/www/html/files.php:302
 msgid "Last Modified"
-msgstr ""
+msgstr "Laas gewysig"
 
 #: var/www/html/files.php:303
 msgid "Size"
-msgstr ""
+msgstr "Grootte"
 
 #: var/www/html/files.php:306
 msgid "Parent Directory"
-msgstr ""
+msgstr "Ouerlêergids"
 
 #: var/www/html/files.php:346
 msgid "FileManager - 404 Not Found"
-msgstr ""
+msgstr "Lêerbestuurder - 404 Nie gevind nie"
 
 #: var/www/html/files.php:347
 #, php-format
 msgid "The requested file %s was not found on your account."
-msgstr ""
+msgstr "Die aangevraagde lêer %s is nie in jou rekening gevind nie."
 
 #: var/www/html/files.php:348
 msgid "Go back to home directory"
-msgstr ""
+msgstr "Gaan terug na die tuisgids"
 
 #: var/www/html/files.php:354
 msgid "FileManager - Login"
-msgstr ""
+msgstr "Lêerbestuurder - Aanmelding"
 
 #: var/www/html/files.php:356
 msgid "Please type in your system account password:"
-msgstr ""
+msgstr "Tik asseblief jou stelselrekeningwagwoord in:"
 
 #: var/www/html/files.php:381
 msgid "FileManager - Rename file"
-msgstr ""
+msgstr "FileManager - Hernoem lêer"
 
 #: var/www/html/files.php:391 var/www/html/files.php:411
 msgid "Go back"
-msgstr ""
+msgstr "Gaan terug"
 
 #: var/www/html/files.php:397
 msgid "FileManager - Edit file"
-msgstr ""
+msgstr "FileManager - Wysig lêer"
 
 #: var/www/html/files.php:410 var/www/html/admin.php:191
 #: var/www/html/admin.php:201 var/www/html/home.php:200
 #: var/www/html/home.php:239
 msgid "Save"
-msgstr ""
+msgstr "Stoor"
 
 #: var/www/html/login.php:27
 msgid "Wrong 2FA code"
-msgstr ""
+msgstr "Verkeerde 2FA-kode"
 
 #: var/www/html/login.php:36
 msgid "Error: username may not be empty."
-msgstr ""
+msgstr "Fout: gebruikersnaam mag nie leeg wees nie."
 
 #: var/www/html/login.php:56
 msgid "Error: Your account is pending admin approval. Please try again later."
 msgstr ""
+"Fout: Jou rekening wag op goedkeuring deur ’n administrateur. Probeer "
+"asseblief later weer."
 
 #: var/www/html/login.php:58
 msgid "Error: Your account is pending creation. Please try again in a minute."
 msgstr ""
+"Fout: Jou rekening wag op skepping. Probeer asseblief oor ’n minuut weer."
 
 #: var/www/html/login.php:62
 msgid "Error: wrong password."
-msgstr ""
+msgstr "Fout: verkeerde wagwoord."
 
 #: var/www/html/login.php:66
 msgid ""
 "Error: username was not found. If you forgot it, you can enter youraccount."
 "onion instead."
 msgstr ""
+"Fout: gebruikersnaam is nie gevind nie. As jy dit vergeet het, kan jy eerder "
+"youraccount.onion invoer."
 
 #: var/www/html/login.php:86 var/www/html/login.php:130
 #: var/www/html/admin.php:24 var/www/common.php:1058
 msgid "Login"
-msgstr ""
+msgstr "Meld aan"
 
 #: var/www/html/login.php:101
 msgid ""
 "To login, please enter the following code to confirm ownership of your key:"
 msgstr ""
+"Om aan te meld, voer asseblief die volgende kode in om eienaarskap van jou "
+"sleutel te bevestig:"
 
 #: var/www/html/login.php:103
 msgid ""
 "To login, please decrypt the following PGP encrypted message and confirm the "
 "code:"
 msgstr ""
+"Om aan te meld, dekripteer asseblief die volgende PGP-geënkripteerde "
+"boodskap en bevestig die kode:"
 
 #: var/www/html/login.php:108 var/www/html/pgp.php:62
 msgid "Confirm"
-msgstr ""
+msgstr "Bevestig"
 
 #: var/www/html/login.php:110
 msgid "Don't have the private key at hand?"
-msgstr ""
+msgstr "Het jy nie die private sleutel byderhand nie?"
 
 #: var/www/html/login.php:110 var/www/html/admin.php:39 var/www/common.php:1086
 msgid "Logout"
-msgstr ""
+msgstr "Teken af"
 
 #: var/www/html/login.php:117
 msgid "Hosting - Login"
-msgstr ""
+msgstr "Hosting - Aanmelding"
 
 #: var/www/html/login.php:123 var/www/html/admin.php:50
 #: var/www/html/admin.php:88 var/www/html/home.php:281
 #: var/www/html/register.php:119
 msgid "Username"
-msgstr ""
+msgstr "Gebruikersnaam"
 
 #: var/www/html/login.php:128 var/www/html/admin.php:22
 #: var/www/html/register.php:122
 msgid "Password"
-msgstr ""
+msgstr "Wagwoord"
 
 #: var/www/html/login.php:132 var/www/html/admin.php:31
 msgid ""
 "If you disabled cookies, please re-enable them. You can't log in without!"
 msgstr ""
+"As jy koekies gedeaktiveer het, aktiveer dit asseblief weer. Jy kan nie "
+"daarsonder aanmeld nie!"
 
 #: var/www/html/password.php:14 var/www/html/password.php:16
 #: var/www/html/admin.php:29 var/www/html/delete.php:10
 msgid "Wrong password!"
-msgstr ""
+msgstr "Verkeerde wagwoord!"
 
 #: var/www/html/password.php:22
 msgid "Successfully changed account password."
-msgstr ""
+msgstr "Rekeningwagwoord suksesvol verander."
 
 #: var/www/html/password.php:27
 msgid ""
 "Successfully changed system account password, change will take effect within "
 "the next minute."
 msgstr ""
+"Stelselrekeningwagwoord suksesvol verander; die verandering sal binne die "
+"volgende minuut in werking tree."
 
 #: var/www/html/password.php:32
 msgid "Successfully changed sql password."
-msgstr ""
+msgstr "SQL-wagwoord suksesvol verander."
 
 #: var/www/html/password.php:34
 msgid "Couldn't update password: Unknown reset type."
-msgstr ""
+msgstr "Kon nie wagwoord bywerk nie: Onbekende hersteltipe."
 
 #: var/www/html/password.php:39 var/www/common.php:1089
 msgid "Change password"
-msgstr ""
+msgstr "Verander wagwoord"
 
 #: var/www/html/password.php:42
 msgid "Reset type:"
-msgstr ""
+msgstr "Hersteltipe:"
 
 #: var/www/html/password.php:47
 msgid "Account"
-msgstr ""
+msgstr "Rekening"
 
 #: var/www/html/password.php:52
 msgid "System account"
-msgstr ""
+msgstr "Stelselrekening"
 
 #: var/www/html/password.php:57
 msgid "MySQL"
-msgstr ""
+msgstr "MySQL"
 
 #: var/www/html/password.php:59
 msgid "Account password:"
-msgstr ""
+msgstr "Rekeningwagwoord:"
 
 #: var/www/html/password.php:60
 msgid "New password:"
-msgstr ""
+msgstr "Nuwe wagwoord:"
 
 #: var/www/html/password.php:61
 msgid "Confirm password:"
-msgstr ""
+msgstr "Bevestig wagwoord:"
 
 #: var/www/html/password.php:62
 msgid "Reset"
-msgstr ""
+msgstr "Herstel"
 
 #: var/www/html/admin.php:9
 msgid "Admin panel"
-msgstr ""
+msgstr "Administrasiepaneel"
 
 #: var/www/html/admin.php:11
 msgid "Hosting - Admin panel"
-msgstr ""
+msgstr "Hosting - Administrasiepaneel"
 
 #: var/www/html/admin.php:37
 #, php-format
 msgid "Approve pending sites (%s)"
-msgstr ""
+msgstr "Keur hangende webwerwe goed (%s)"
 
 #: var/www/html/admin.php:39
 msgid "List of accounts"
-msgstr ""
+msgstr "Lys van rekeninge"
 
 #: var/www/html/admin.php:39
 msgid "Delete accounts"
-msgstr ""
+msgstr "Skrap rekeninge"
 
 #: var/www/html/admin.php:39
 msgid "Suspend hidden services"
-msgstr ""
+msgstr "Skort versteekte dienste op"
 
 #: var/www/html/admin.php:39
 msgid "Edit hidden services"
-msgstr ""
+msgstr "Wysig versteekte dienste"
 
 #: var/www/html/admin.php:41
 msgid "Welcome to the admin panel!"
-msgstr ""
+msgstr "Welkom by die administrasiepaneel!"
 
 #: var/www/html/admin.php:50 var/www/html/admin.php:88
 #: var/www/html/home.php:179 var/www/html/home.php:228
 #: var/www/html/home.php:259
 msgid "Action"
-msgstr ""
+msgstr "Aksie"
 
 #: var/www/html/admin.php:71 var/www/html/admin.php:128
 msgid "Suspend"
-msgstr ""
+msgstr "Skort op"
 
 #: var/www/html/admin.php:82
 msgid "Successfully approved"
-msgstr ""
+msgstr "Suksesvol goedgekeur"
 
 #: var/www/html/admin.php:88
 msgid "Onion address"
-msgstr ""
+msgstr "Onion-adres"
 
 #: var/www/html/admin.php:91
 msgid "Approve"
-msgstr ""
+msgstr "Keur goed"
 
 #: var/www/html/admin.php:96
 msgid "Delete accounts:"
-msgstr ""
+msgstr "Vee rekeninge uit:"
 
 #: var/www/html/admin.php:99 var/www/html/admin.php:125
 #: var/www/html/admin.php:152
 msgid "Onion address:"
-msgstr ""
+msgstr "Onion-adres:"
 
 #: var/www/html/admin.php:112
 msgid "Successfully queued for deletion!"
-msgstr ""
+msgstr "Suksesvol vir uitvee in die tou geplaas!"
 
 #: var/www/html/admin.php:114 var/www/html/admin.php:141
 #: var/www/html/admin.php:203
 msgid "Onion address not hosted by us!"
-msgstr ""
+msgstr "Onion-adres word nie deur ons gehuisves nie!"
 
 #: var/www/html/admin.php:117 var/www/html/admin.php:144
 #: var/www/html/admin.php:206
 msgid "Invalid onion address!"
-msgstr ""
+msgstr "Ongeldige onion-adres!"
 
 #: var/www/html/admin.php:122
 msgid "Suspend hidden service:"
-msgstr ""
+msgstr "Skort versteekte diens op:"
 
 #: var/www/html/admin.php:138
 msgid "Successfully queued for suspension!"
-msgstr ""
+msgstr "Suksesvol vir opskorting in die tou geplaas!"
 
 #: var/www/html/admin.php:149
 msgid "Edit hidden service:"
-msgstr ""
+msgstr "Wysig versteekte diens:"
 
 #: var/www/html/admin.php:183
 msgid "Changes successfully saved!"
-msgstr ""
+msgstr "Veranderinge suksesvol gestoor!"
 
 #: var/www/html/admin.php:191 var/www/html/home.php:179
 msgid "Onion"
-msgstr ""
+msgstr "Onion"
 
 #: var/www/html/admin.php:191 var/www/html/admin.php:195
 #: var/www/html/admin.php:198 var/www/html/home.php:179
 #: var/www/html/home.php:193 var/www/html/home.php:196
 #: var/www/html/home.php:228 var/www/html/home.php:237
 msgid "Enabled"
-msgstr ""
+msgstr "Geaktiveer"
 
 #: var/www/html/admin.php:191 var/www/html/home.php:179
 msgid "SMTP enabled"
-msgstr ""
+msgstr "SMTP geaktiveer"
 
 #: var/www/html/admin.php:191 var/www/html/home.php:179
 msgid "Nr. of intros"
-msgstr ""
+msgstr "Aantal intro's"
 
 #: var/www/html/admin.php:191 var/www/html/home.php:179
 msgid "Max streams per rend circuit"
-msgstr ""
+msgstr "Maks. strome per rend-kring"
 
 #: var/www/html/faq.php:4 var/www/common.php:1060
 msgid "FAQ"
-msgstr ""
+msgstr "Gereelde vrae"
 
 #: var/www/html/faq.php:6
 msgid "Hosting - FAQ"
-msgstr ""
+msgstr "Webhuisvesting - Gereelde vrae"
 
 #: var/www/html/faq.php:9
 msgid "Question"
-msgstr ""
+msgstr "Vraag"
 
 #: var/www/html/faq.php:9
 msgid "Answer"
-msgstr ""
+msgstr "Antwoord"
 
 #: var/www/html/faq.php:10
 msgid "Your rules are so strict. Can't you make an exception for my site?"
 msgstr ""
+"Jou reëls is so streng. Kan jy nie 'n uitsondering vir my webwerf maak nie?"
 
 #: var/www/html/faq.php:10
 msgid ""
@@ -678,10 +719,14 @@ msgid ""
 "have to for every other site as well which is the same as if the rules "
 "didn't exist."
 msgstr ""
+"Nee, ek sal nie vir enige webwerf uitsonderings maak nie, en ek is ook nie "
+"omkoopbaar as jy my geld aanbied nie. Sodra ek 'n uitsondering vir jou "
+"webwerf maak, sal ek dit ook vir elke ander webwerf moet doen, wat dieselfde "
+"is asof die reëls nie bestaan het nie."
 
 #: var/www/html/faq.php:11
 msgid "I have an .htaccess file, but it doesn't work. How can I fix it?"
-msgstr ""
+msgstr "Ek het 'n .htaccess-lêer, maar dit werk nie. Hoe kan ek dit regstel?"
 
 #: var/www/html/faq.php:11
 #, php-format
@@ -692,10 +737,16 @@ msgid ""
 "a> and tell me your sites address where the .htaccess file is. I will then "
 "check your .htaccess and convert the rules to NginX rules and apply those."
 msgstr ""
+".htaccess-lêers is bedoel vir Apache2-webbedieners. My bediener is op NginX "
+"gebaseer, wat baie vinniger is omdat dit statiese konfigurasielêers gebruik "
+"en nie lêers soos .htaccess tydens looptyd lees nie. Jy kan <a href=\"%s\">"
+"kontak my</a> en vir my sê wat die adres is van jou webwerf waarop die "
+".htaccess-lêer is. Ek sal dan jou .htaccess-lêer nagaan, die reëls na NginX-"
+"reëls omskakel en dit toepas."
 
 #: var/www/html/faq.php:12
 msgid "I just uploaded my page, but it's broken. HELP!"
-msgstr ""
+msgstr "Ek het pas my bladsy opgelaai, maar dit werk nie. HELP!"
 
 #: var/www/html/faq.php:12
 #, php-format
@@ -704,18 +755,21 @@ msgid ""
 "located in an .htaccess file or are mentioned in a README file. Just <a "
 "href=\"%s\">contact me</a> in this case. Also see the previous question."
 msgstr ""
+"Heel waarskynlik gebruik jou webwerf herskryfreëls, wat gewoonlik in 'n "
+".htaccess-lêer is of in 'n README-lêer genoem word. <a href=\"%s\">kontak "
+"my</a> my in dié geval. Sien ook die vorige vraag."
 
 #: var/www/html/faq.php:13
 msgid "Can I host a porn site?"
-msgstr ""
+msgstr "Kan ek 'n pornografiese webwerf huisves?"
 
 #: var/www/html/faq.php:13
 msgid "Yes as long as your content is legal you may upload adult content."
-msgstr ""
+msgstr "Ja, solank jou inhoud wettig is, mag jy inhoud vir volwassenes oplaai."
 
 #: var/www/html/faq.php:14
 msgid "What is the directory structure for when I connect via sftp?"
-msgstr ""
+msgstr "Wat is die gidsstruktuur wanneer ek via sftp koppel?"
 
 #: var/www/html/faq.php:14
 msgid ""
@@ -730,12 +784,23 @@ msgid ""
 "authorized_keys in this folder, you can authenticate to sftp using your ssh "
 "key, without a password"
 msgstr ""
+"Daar is verskeie gidse op die bediener vir jou rekening:<br><b>Maildir</b> - "
+"word gebruik om jou e-pos te stoor (moenie daaraan raak nie)<br><b>data</"
+"b> - Jy kan toepassingsdata hier stoor wat nie via jou webwerf toeganklik "
+"behoort te wees nie. Bv. konfigurasie- of databasislêers.<br><b>tmp</b> - "
+"enigiets wat hier gestoor word, sal ná ongeveer 24 uur outomaties uitgevee "
+"word<br><b>www</b> - hier laai jy jou webwerf op, wat dan onder jou domein "
+"beskikbaar word.<br><b>logs</b> - jy sal webbedienerlogboeke hier vind<br><b>"
+".ssh</b> - deur jou SSH-openbare sleutel as authorized_keys in hierdie gids "
+"op te laai, kan jy met jou SSH-sleutel by sftp aanmeld sonder 'n wagwoord"
 
 #: var/www/html/faq.php:15
 msgid ""
 "My application is very ressource intensive, or I want to host a different "
 "service e.g. my own tor relay. Can you get me a VPS?"
 msgstr ""
+"My toepassing gebruik baie hulpbronne, of ek wil 'n ander diens huisves, bv. "
+"my eie Tor-aflos. Kan jy vir my 'n VPS kry?"
 
 #: var/www/html/faq.php:15
 #, php-format
@@ -746,11 +811,18 @@ msgid ""
 "managed VPS hosting. However, this will not be for free. It depends on which "
 "server you want me to get. For details, <a href=\"%s\">contact me</a>"
 msgstr ""
+"Ja, as jy spesiale vereistes het, 'n toegewyde VPS vir jou toepassing wil "
+"hê, of net die Tor-netwerk (of ander netwerke) anoniem wil ondersteun sonder "
+"om self die bediener op te stel, ens., kan ek jou bestuurde VPS-gasheerdiens "
+"aanbied. Dit sal egter nie gratis wees nie. Dit hang af van watter bediener "
+"jy wil hê ek moet kry. Vir meer besonderhede: <a href=\"%s\">kontak my</a>"
 
 #: var/www/html/faq.php:16
 msgid ""
 "I want to also publish my site on clearnet. Can you offer a clearnet relay?"
 msgstr ""
+"Ek wil my webwerf ook op die clearnet publiseer. Kan jy 'n clearnet-aflos "
+"aanbied?"
 
 #: var/www/html/faq.php:16
 #, php-format
@@ -761,11 +833,18 @@ msgid ""
 "href=\"%2$s\">contact me</a> for setting up an SSL certificate for your "
 "domain."
 msgstr ""
+"Ja, ek kan vir jou 'n gratis subdomein van %1$s aanbied, wat jy in jou "
+"kontroleskerm kan opstel. Of, as jy jou eie domein het, kan jy dit gebruik, "
+"jou DNS-instellings na die IP-adresse wys wat in jou kontroleskerm verskaf "
+"word, en <a href=\"%2$s\">kontak my</a> om 'n SSL-sertifikaat vir jou domein "
+"op te stel."
 
 #: var/www/html/faq.php:17
 msgid ""
 "I'm using CloudFlare, but when I open my site, it shows too many redirects."
 msgstr ""
+"Ek gebruik CloudFlare, maar wanneer ek my webwerf oopmaak, wys dit dat daar "
+"te veel herleidings is."
 
 #: var/www/html/faq.php:17
 msgid ""
@@ -779,66 +858,84 @@ msgid ""
 "SSL. Change the setting from Flexible to Full, which makes CloudFlare use a "
 "secure https:// connection when talking to my server."
 msgstr ""
+"CloudFlare stuur by verstek ongeënkripteerde versoeke na die "
+"agterkantbediener, maar my bediener sê vir enige kliënt wat ’n onveilige "
+"verbinding wil gebruik om na ’n veilige verbinding op te gradeer en eerder "
+"https:// as http:// te gebruik. CloudFlare stuur hierdie herleiding bloot "
+"aan die kliënt deur, wat CloudFlare dan weer vir dieselfde ding vra, maar "
+"CloudFlare maak steeds met ’n onveilige http://-verbinding aan my bediener "
+"verbinding. Om dit reg te stel, gaan na jou CloudFlare-kontroleskerm en "
+"bestuur jou domeininstellings. Onder \"Crypto\" kan jy die instellings vir "
+"SSL vind. Verander die instelling van Flexible na Full, sodat CloudFlare ’n "
+"veilige https://-verbinding gebruik wanneer dit met my bediener kommunikeer."
 
 #: var/www/html/pgp.php:4 var/www/common.php:1088
 msgid "PGP 2FA"
-msgstr ""
+msgstr "PGP 2FA"
 
 #: var/www/html/pgp.php:17
 msgid "There was an error importing the key"
-msgstr ""
+msgstr "Daar was ’n fout met die invoer van die sleutel"
 
 #: var/www/html/pgp.php:27
 msgid "Sorry, the code was incorrect"
-msgstr ""
+msgstr "Jammer, die kode was verkeerd"
 
 #: var/www/html/pgp.php:38
 msgid "Yay, PGP based 2FA is enabled!"
-msgstr ""
+msgstr "Jippie, PGP-gebaseerde 2FA is geaktiveer!"
 
 #: var/www/html/pgp.php:48
 msgid ""
 "Sorry, this key can't be used to encrypt a message to you. Your key may have "
 "expired or has been revoked."
 msgstr ""
+"Jammer, hierdie sleutel kan nie gebruik word om 'n boodskap aan jou te "
+"enkripteer nie. Jou sleutel het dalk verval of is herroep."
 
 #: var/www/html/pgp.php:56
 msgid ""
 "To enable 2FA, please enter the following code to confirm ownership of your "
 "key:"
 msgstr ""
+"Voer asseblief die volgende kode in om eienaarskap van jou sleutel te "
+"bevestig en 2FA te aktiveer:"
 
 #: var/www/html/pgp.php:57
 msgid ""
 "To enable 2FA using your PGP key, please decrypt the following PGP encrypted "
 "message and confirm the code:"
 msgstr ""
+"Om 2FA met jou PGP-sleutel te aktiveer, dekripteer asseblief die volgende "
+"PGP-geënkripteerde boodskap en bevestig die kode:"
 
 #: var/www/html/pgp.php:71
 msgid "Add your PGP key for more security features like 2FA:"
-msgstr ""
+msgstr "Voeg jou PGP-sleutel by vir meer sekuriteitskenmerke soos 2FA:"
 
 #: var/www/html/pgp.php:76
 msgid "Update PGP key"
-msgstr ""
+msgstr "Dateer PGP-sleutel op"
 
 #: var/www/html/delete.php:22
 msgid ""
 "This will delete your account and all data associated with it. It can't be "
 "un-done. Are you sure?"
 msgstr ""
+"Dit sal jou rekening en al die data wat daarmee geassosieer word, uitvee. "
+"Dit kan nie ongedaan gemaak word nie. Is jy seker?"
 
 #: var/www/html/delete.php:25
 msgid "Enter your account password to confirm"
-msgstr ""
+msgstr "Voer jou rekeningwagwoord in om te bevestig"
 
 #: var/www/html/delete.php:28
 msgid "No, don't delete."
-msgstr ""
+msgstr "Nee, moenie uitvee nie."
 
 #: var/www/html/home.php:16
 msgid "Delete database"
-msgstr ""
+msgstr "Vee databasis uit"
 
 #: var/www/html/home.php:18
 #, php-format
@@ -846,18 +943,20 @@ msgid ""
 "This will delete your database %s and all data associated with it. It can't "
 "be un-done. Are you sure?"
 msgstr ""
+"Dit sal jou databasis %s en al die data wat daarmee geassosieer word, "
+"uitvee. Dit kan nie ongedaan gemaak word nie. Is jy seker?"
 
 #: var/www/html/home.php:21 var/www/html/home.php:42 var/www/html/home.php:118
 msgid "Yes, delete"
-msgstr ""
+msgstr "Ja, vee uit"
 
 #: var/www/html/home.php:23 var/www/html/home.php:44 var/www/html/home.php:120
 msgid "No, don't delete"
-msgstr ""
+msgstr "Nee, moenie uitvee nie"
 
 #: var/www/html/home.php:37
 msgid "Delete onion domain"
-msgstr ""
+msgstr "Vee onion-domein uit"
 
 #: var/www/html/home.php:39
 #, php-format
@@ -865,14 +964,16 @@ msgid ""
 "This will delete your onion domain %s and all data asociated with it. It "
 "can't be un-done. Are you sure?"
 msgstr ""
+"Dit sal jou onion-domein %s en al die data wat daarmee geassosieer word, "
+"uitvee. Dit kan nie ongedaan gemaak word nie. Is jy seker?"
 
 #: var/www/html/home.php:65 var/www/html/register.php:72
 msgid "Error onion already exists."
-msgstr ""
+msgstr "Fout: onion bestaan reeds."
 
 #: var/www/html/home.php:113
 msgid "Delete domain"
-msgstr ""
+msgstr "Skrap domein"
 
 #: var/www/html/home.php:115
 #, php-format
@@ -880,71 +981,73 @@ msgid ""
 "This will delete your domain %s and all data asociated with it. It can't be "
 "un-done. Are you sure?"
 msgstr ""
+"Dit sal jou domein %s en alle data wat daarmee geassosieer word, uitvee. Dit "
+"kan nie ongedaan gemaak word nie. Is jy seker?"
 
 #: var/www/html/home.php:171 var/www/common.php:1087
 msgid "Dashboard"
-msgstr ""
+msgstr "Kontroleskerm"
 
 #: var/www/html/home.php:176
 #, php-format
 msgid "Enter system account password to check your %s mail:"
-msgstr ""
+msgstr "Voer die wagwoord van die stelselrekening in om jou %s-pos na te gaan:"
 
 #: var/www/html/home.php:176
 msgid "Login to webmail"
-msgstr ""
+msgstr "Meld aan by webpos"
 
 #: var/www/html/home.php:177
 msgid "Onion domains"
-msgstr ""
+msgstr "Onion-domeine"
 
 #: var/www/html/home.php:179
 msgid "Private key"
-msgstr ""
+msgstr "Privaat sleutel"
 
 #: var/www/html/home.php:189
 msgid "Show private key"
-msgstr ""
+msgstr "Wys privaat sleutel"
 
 #: var/www/html/home.php:203 var/www/html/home.php:242
 msgid "Unavailable"
-msgstr ""
+msgstr "Nie beskikbaar nie"
 
 #: var/www/html/home.php:209
 msgid "Add additional hidden service:"
-msgstr ""
+msgstr "Voeg nog 'n verborge diens by:"
 
 #: var/www/html/home.php:212 var/www/html/register.php:150
 msgid "Random v3 Address"
-msgstr ""
+msgstr "Willekeurige v3-adres"
 
 #: var/www/html/home.php:215 var/www/html/register.php:151
 msgid "Random v2 Address"
-msgstr ""
+msgstr "Willekeurige v2-adres"
 
 #: var/www/html/home.php:218 var/www/html/register.php:152
 msgid "Custom private key"
-msgstr ""
+msgstr "Pasgemaakte privaat sleutel"
 
 #: var/www/html/home.php:222
 msgid "Add onion"
-msgstr ""
+msgstr "Voeg onion by"
 
 #: var/www/html/home.php:226
 msgid "Clearnet domains"
-msgstr ""
+msgstr "Clearnet-domeine"
 
 #: var/www/html/home.php:228
 msgid "Domain"
-msgstr ""
+msgstr "Domein"
 
 #: var/www/html/home.php:248
 msgid "Add additional domain:"
-msgstr ""
+msgstr "Voeg nog 'n domein by:"
 
 #: var/www/html/home.php:252
 msgid "Add domain"
-msgstr ""
+msgstr "Voeg domein by"
 
 #: var/www/html/home.php:255
 #, php-format
@@ -954,30 +1057,34 @@ msgid ""
 "settings, <a href=\"%3$s\" target=\"_blank\">contact me</a> to configure the "
 "SSL certificate. You may also use any subdomain of %4$s"
 msgstr ""
+"Om jou clearnet-domein te aktiveer, wysig jou DNS-instellings en voer %1$s "
+"as jou A-rekord en %2$s as jou AAAA-rekord in. Nadat jy jou DNS-instellings "
+"gewysig het, <a href=\"%3$s\" target=\"_blank\">kontak my</a> om die SSL-"
+"sertifikaat op te stel. Jy kan ook enige subdomein van %4$s"
 
 #: var/www/html/home.php:257
 msgid "MySQL Database"
-msgstr ""
+msgstr "MySQL-databasis"
 
 #: var/www/html/home.php:259
 msgid "Database"
-msgstr ""
+msgstr "Databasis"
 
 #: var/www/html/home.php:259 var/www/html/home.php:281
 msgid "Host"
-msgstr ""
+msgstr "Gasheer"
 
 #: var/www/html/home.php:259
 msgid "User"
-msgstr ""
+msgstr "Gebruiker"
 
 #: var/www/html/home.php:274
 msgid "Add new database"
-msgstr ""
+msgstr "Voeg nuwe databasis by"
 
 #: var/www/html/home.php:277
 msgid "Change MySQL password"
-msgstr ""
+msgstr "Verander MySQL-wagwoord"
 
 #: var/www/html/home.php:278
 #, php-format
@@ -986,115 +1093,125 @@ msgid ""
 "href=\"/adminer/?username=%s\" target=\"_blank\">Adminer</a> for web based "
 "database administration."
 msgstr ""
+"Jy kan <a href=\"/phpmyadmin/\" target=\"_blank\">PHPMyAdmin</a> en <a "
+"href=\"/adminer/?username=%s\" target=\"_blank\">Adminer</a> vir "
+"webgebaseerde databasisadministrasie gebruik."
 
 #: var/www/html/home.php:279
 msgid "System Account"
-msgstr ""
+msgstr "Stelselrekening"
 
 #: var/www/html/home.php:281
 msgid "SFTP Port"
-msgstr ""
+msgstr "SFTP-poort"
 
 #: var/www/html/home.php:281
 msgid "POP3 Port"
-msgstr ""
+msgstr "POP3-poort"
 
 #: var/www/html/home.php:281
 msgid "IMAP Port"
-msgstr ""
+msgstr "IMAP-poort"
 
 #: var/www/html/home.php:281
 msgid "SMTP port"
-msgstr ""
+msgstr "SMTP-poort"
 
 #: var/www/html/home.php:288
 msgid "Change system account password"
-msgstr ""
+msgstr "Verander die wagwoord vir die stelselrekening"
 
 #: var/www/html/home.php:289
 msgid ""
 "You can use the <a target=\"_blank\" href=\"files.php\">FileManager</a> for "
 "web based file management."
 msgstr ""
+"Jy kan die <a target=\"_blank\" href=\"files.php\">FileManager</a> vir "
+"webgebaseerde lêerbestuur gebruik."
 
 #: var/www/html/home.php:297
 #, php-format
 msgid "%1$d of %2$d - %3$f%%"
-msgstr ""
+msgstr "%1$d van %2$d - %3$f%%"
 
 #: var/www/html/home.php:299
 msgid "Your disk usage:"
-msgstr ""
+msgstr "Jou skyfgebruik:"
 
 #: var/www/html/home.php:299 var/www/html/home.php:300
 #, php-format
 msgid "%s (updated hourly)"
-msgstr ""
+msgstr "%s (uurliks bygewerk)"
 
 #: var/www/html/home.php:299 var/www/html/home.php:300
 msgid "Upgrade"
-msgstr ""
+msgstr "Opgradeer"
 
 #: var/www/html/home.php:300
 msgid "Your file number usage:"
-msgstr ""
+msgstr "Jou lêernommergebruik:"
 
 #: var/www/html/home.php:301
 msgid "Logs"
-msgstr ""
+msgstr "Logboeke"
 
 #: var/www/html/home.php:303
 msgid "Date"
-msgstr ""
+msgstr "Datum"
 
 #: var/www/html/home.php:304
 msgid "Today"
-msgstr ""
+msgstr "Vandag"
 
 #: var/www/html/home.php:305
 msgid "Yesterday"
-msgstr ""
+msgstr "Gister"
 
 #: var/www/html/register.php:9 var/www/html/register.php:158
 #: var/www/common.php:1057
 msgid "Register"
-msgstr ""
+msgstr "Registreer"
 
 #: var/www/html/register.php:11
 msgid "Hosting - Register"
-msgstr ""
+msgstr "Gasheerdiens - Registreer"
 
 #: var/www/html/register.php:37
 msgid "Error: password empty."
-msgstr ""
+msgstr "Fout: wagwoord is leeg."
 
 #: var/www/html/register.php:40
 msgid "Error: password confirmation does not match."
-msgstr ""
+msgstr "Fout: wagwoordbevestiging stem nie ooreen nie."
 
 #: var/www/html/register.php:43
 msgid "Error: username empty."
-msgstr ""
+msgstr "Fout: gebruikersnaam is leeg."
 
 #: var/www/html/register.php:46
 msgid ""
 "Error: username may only contain characters that are in the rage of a-z "
 "(lower case) - . _ and 0-9."
 msgstr ""
+"Fout: gebruikersnaam mag slegs karakters bevat wat binne die reeks a-z "
+"(kleinletters), - . _ en 0-9 val."
 
 #: var/www/html/register.php:49
 msgid "Error: username may not be longer than 50 characters."
-msgstr ""
+msgstr "Fout: gebruikersnaam mag nie langer as 50 karakters wees nie."
 
 #: var/www/html/register.php:55
 msgid "Error: this username is already registered."
-msgstr ""
+msgstr "Fout: hierdie gebruikersnaam is reeds geregistreer."
 
 #: var/www/html/register.php:95
 msgid ""
 "To prevent abuse a site can only be registered every 60 seconds, but one has "
 "already been registered within the last 60 seconds. Please try again."
 msgstr ""
+"Om misbruik te voorkom, kan ’n webwerf slegs elke 60 sekondes geregistreer "
+"word, maar een is reeds binne die afgelope 60 sekondes geregistreer. Probeer "
+"asseblief weer."
 
 #: var/www/html/register.php:114
 #, php-format
@@ -1103,53 +1220,55 @@ msgid ""
 "minute until the changes have been processed. You can then <a href=\"login."
 "php\">login</a>."
 msgstr ""
+"Jou onion-domein %s is suksesvol geskep. Wag asseblief tot een minuut totdat "
+"die veranderinge verwerk is. Jy kan dan <a href=\"login.php\">aanmeld</a>."
 
 #: var/www/html/register.php:123
 msgid "Confirm password"
-msgstr ""
+msgstr "Bevestig wagwoord"
 
 #: var/www/html/register.php:137
 msgid "PHP version"
-msgstr ""
+msgstr "PHP-weergawe"
 
 #: var/www/html/register.php:138
 msgid "None"
-msgstr ""
+msgstr "Geen"
 
 #: var/www/html/register.php:147
 msgid "Publish site on list of hosted sites"
-msgstr ""
+msgstr "Publiseer webwerf op die lys van gehoste webwerwe"
 
 #: var/www/html/register.php:148
 msgid "Enable autoindex (listing of files)"
-msgstr ""
+msgstr "Aktiveer outo-indeksering (lys van lêers)"
 
 #: var/www/html/register.php:149
 msgid "Type of hidden service:"
-msgstr ""
+msgstr "Tipe versteekte diens:"
 
 #: var/www/html/register.php:157
 #, php-format
 msgid ""
 "I have read and agreed to the <a href=\"%s\" target=\"_blank\">Privacy "
 "Policy</a>"
-msgstr ""
+msgstr "Ek het die <a href=\"%s\" target=\"_blank\">Privaatheidsbeleid</a>"
 
 #: var/www/setup.php:13 var/www/setup.php:16
 msgid "Error: No database connection!"
-msgstr ""
+msgstr "Fout: Geen databasisverbinding nie!"
 
 #: var/www/setup.php:36
 msgid "Database and files have successfully been set up"
-msgstr ""
+msgstr "Databasis en lêers is suksesvol opgestel"
 
 #: var/www/setup.php:287
 msgid "Updating chroots, this might take a while…"
-msgstr ""
+msgstr "Besig om chroots op te dateer, dit kan 'n rukkie neem…"
 
 #: var/www/setup.php:307
 msgid "Suspended"
-msgstr ""
+msgstr "Opgeskort"
 
 #: var/www/setup.php:307
 #, php-format
@@ -1157,6 +1276,8 @@ msgid ""
 "This domain has been suspended due to violation of <a href=\"%s\">hosting "
 "rules</a>."
 msgstr ""
+"Hierdie domein is opgeskort weens 'n oortreding van <a href=\"%s\">"
+"gasheerreëls</a>."
 
 #: var/www/setup.php:387
 #, php-format
@@ -1164,32 +1285,34 @@ msgid ""
 "Successfully added new instance %1$s. Don't forget to add %2$s as allowed "
 "user to your firewall rules in /etc/rc.local"
 msgstr ""
+"Nuwe instansie suksesvol bygevoeg %1$s. Moenie vergeet om %2$s as 'n "
+"toegelate gebruiker by jou firewallreëls in /etc/rc.local te voeg nie"
 
 #: var/www/setup.php:421
 msgid "Done - Database and files have been updated to the latest version :)"
-msgstr ""
+msgstr "Klaar - Databasis en lêers is opgedateer na die nuutste weergawe :)"
 
 #: var/www/common.php:203
 msgid "Copy:"
-msgstr ""
+msgstr "Kopie:"
 
 #: var/www/common.php:814
 msgid "Invalid CSRF token, please try again."
-msgstr ""
+msgstr "Ongeldige CSRF-token, probeer asseblief weer."
 
 #: var/www/common.php:836
 msgid "No Connection to MySQL database!"
-msgstr ""
+msgstr "Geen verbinding met MySQL-databasis!"
 
 #: var/www/common.php:1084
 #, php-format
 msgid "Logged in as %s"
-msgstr ""
+msgstr "Aangemeld as %s"
 
 #: var/www/common.php:1090
 msgid "FileManager"
-msgstr ""
+msgstr "Lêerbestuurder"
 
 #: var/www/common.php:1091
 msgid "Delete account"
-msgstr ""
+msgstr "Verwyder rekening"

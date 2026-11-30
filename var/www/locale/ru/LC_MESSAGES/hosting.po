@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-01-30 17:36+0100\n"
-"PO-Revision-Date: 2023-08-14 07:27+0000\n"
-"Last-Translator: Goatli <goatli@porcod.io>\n"
+"PO-Revision-Date: 2026-11-30 21:46+0000\n"
+"Last-Translator: OpenAI <noreply-mt-openai@weblate.org>\n"
 "Language-Team: Russian <https://weblate.danwin1210.de/projects/DanWin/"
 "hosting/ru/>\n"
 "Language: ru\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Weblate 4.18.2\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: var/www/find_old.php:12 var/www/find_old.php:28 var/www/find_old.php:44
 #: var/www/cron.php:29 var/www/cron.php:55 var/www/cron.php:98
@@ -40,7 +40,7 @@ msgstr "Инфо"
 
 #: var/www/html/index.php:6
 msgid "Hosting - Info"
-msgstr ""
+msgstr "Хостинг — информация"
 
 #: var/www/html/index.php:8
 msgid "Here you can get yourself a free web hosting account on my server."
@@ -57,7 +57,7 @@ msgstr "Полностью бесплатный и анонимный Tor веб
 #: var/www/html/index.php:12
 #, php-format
 msgid "Choose between PHP %s or no PHP support"
-msgstr ""
+msgstr "Выберите PHP %s или вариант без поддержки PHP"
 
 #: var/www/html/index.php:13
 msgid "Nginx Webserver"
@@ -70,7 +70,7 @@ msgstr "Поддержка SQLite"
 #: var/www/html/index.php:15
 #, php-format
 msgid "Up to %d MariaDB (MySQL) databases"
-msgstr ""
+msgstr "До %d баз данных MariaDB (MySQL)"
 
 #: var/www/html/index.php:16
 msgid ""
@@ -78,10 +78,12 @@ msgid ""
 "adminer/\" target=\"_blank\">Adminer</a> for web based database "
 "administration"
 msgstr ""
+"<a href=\"/phpmyadmin/\" target=\"_blank\">PHPMyAdmin</a> и <a href=\"/"
+"adminer/\" target=\"_blank\">Adminer</a> для веб-администрирования баз данных"
 
 #: var/www/html/index.php:17
 msgid "Web-based file manager"
-msgstr ""
+msgstr "Веб-файловый менеджер"
 
 #: var/www/html/index.php:18
 msgid "SFTP access"
@@ -93,11 +95,11 @@ msgstr "доступ из командной строки к оболочке ч
 
 #: var/www/html/index.php:20
 msgid "1GB disk quota and a maximum of 100.000 files"
-msgstr ""
+msgstr "Дисковая квота 1 ГБ и не более 100 000 файлов"
 
 #: var/www/html/index.php:20
 msgid " - upgradable"
-msgstr ""
+msgstr " - можно увеличить"
 
 #: var/www/html/index.php:21
 #, php-format
@@ -105,29 +107,33 @@ msgid ""
 "mail() can send e-mails from your_system_account@%1$s "
 "(your_system_account@%2$s for clearnet)"
 msgstr ""
+"mail() может отправлять электронные письма с адреса your_system_account@%1$s "
+"(your_system_account@%2$s для открытой сети)"
 
 #: var/www/html/index.php:22
 msgid "Webmail and IMAP, POP3 and SMTP access to your mail account"
-msgstr ""
+msgstr "Веб-почта и доступ к почтовому аккаунту по IMAP, POP3 и SMTP"
 
 #: var/www/html/index.php:23
 msgid "Your own .onion domains"
-msgstr ""
+msgstr "Собственные домены .onion"
 
 #: var/www/html/index.php:24
 #, php-format
 msgid "Clearnet domains or a free subdomain of %s"
-msgstr ""
+msgstr "Домены в открытой сети или бесплатный поддомен %s"
 
 #: var/www/html/index.php:25
 msgid ""
 "Empty/Unused accounts will be automatically deleted after a month of "
 "inactivity"
 msgstr ""
+"Пустые/неиспользуемые учетные записи будут автоматически удалены после "
+"месяца бездействия"
 
 #: var/www/html/index.php:26
 msgid "PGP based Two-Factor Authentication (2FA)"
-msgstr ""
+msgstr "Двухфакторная аутентификация (2FA) на основе PGP"
 
 #: var/www/html/index.php:27
 #, php-format
@@ -135,10 +141,12 @@ msgid ""
 "There is a missing feature, or you need a special configuration? Just <a "
 "href=\"%s\">contact me</a> and I'll see what I can do."
 msgstr ""
+"Не хватает какой-то функции или вам нужна особая конфигурация? Просто <a "
+"href=\"%s\">свяжитесь со мной</a> и я посмотрю, что могу сделать."
 
 #: var/www/html/index.php:28
 msgid "More to come…"
-msgstr ""
+msgstr "Продолжение следует…"
 
 #: var/www/html/index.php:30
 msgid "Rules"
@@ -146,68 +154,80 @@ msgstr "Правила"
 
 #: var/www/html/index.php:32
 msgid "No child pornography!"
-msgstr ""
+msgstr "Никакой детской порнографии!"
 
 #: var/www/html/index.php:33
 msgid "No terroristic propaganda!"
-msgstr ""
+msgstr "Никакой террористической пропаганды!"
 
 #: var/www/html/index.php:34
 msgid "No illegal content according to German law!"
-msgstr ""
+msgstr "Никакого незаконного контента согласно законодательству Германии!"
 
 #: var/www/html/index.php:35
 msgid "No malware! (e.g. botnets)"
-msgstr ""
+msgstr "Никакого вредоносного ПО! (например, ботнетов)"
 
 #: var/www/html/index.php:36
 msgid "No phishing, scams or spam!"
-msgstr ""
+msgstr "Никакого фишинга, мошенничества и спама!"
 
 #: var/www/html/index.php:37
 msgid "No mining without explicit user permission! (e.g. using coinhive)"
 msgstr ""
+"Майнинг запрещён без явного разрешения пользователя! (например, с "
+"использованием coinhive)"
 
 #: var/www/html/index.php:38
 msgid ""
 "No shops, markets or any other sites dedicated to making money! (This is a "
 "FREE hosting!)"
 msgstr ""
+"Никаких магазинов, рынков и других сайтов, созданных для заработка! (Это "
+"БЕСПЛАТНЫЙ хостинг!)"
 
 #: var/www/html/index.php:39
 msgid ""
 "No proxy scripts! (You are already using Tor and this will just burden the "
 "network)"
 msgstr ""
+"Никаких прокси-скриптов! (Вы уже используете Tor, и это лишь создаст "
+"нагрузку на сеть)"
 
 #: var/www/html/index.php:40
 msgid "No IP logger or similar de-anonymizer sites!"
-msgstr ""
+msgstr "Никаких IP-логгеров и подобных сайтов для деанонимизации!"
 
 #: var/www/html/index.php:41
 msgid ""
 "I preserve the right to delete any site for violating these rules and adding "
 "new rules at any time."
 msgstr ""
+"Я оставляю за собой право в любое время удалять любые сайты за нарушение "
+"этих правил и добавлять новые правила."
 
 #: var/www/html/index.php:42
 msgid ""
 "Should you not honor these rules, I will (have to) work together with Law "
 "Enforcement!"
 msgstr ""
+"Если вы не будете соблюдать эти правила, мне придётся сотрудничать с "
+"правоохранительными органами!"
 
 #: var/www/html/list.php:5 var/www/common.php:1059
 msgid "List of hosted sites"
-msgstr ""
+msgstr "Список размещённых сайтов"
 
 #: var/www/html/list.php:7
 msgid "Hosting - List of hosted sites"
-msgstr ""
+msgstr "Хостинг — список размещённых сайтов"
 
 #: var/www/html/list.php:14
 #, php-format
 msgid "Here is a list of %1$d public hosted sites (%2$d sites hidden):"
 msgstr ""
+"Здесь представлен список из %1$d общедоступных сайтов хостинга (%2$d сайтов "
+"скрыто):"
 
 #: var/www/html/list.php:16 var/www/html/admin.php:50
 msgid "Onion link"
@@ -215,55 +235,55 @@ msgstr "Ссылка"
 
 #: var/www/html/coinpayments_ipn.php:5
 msgid "Upgrades disabled"
-msgstr ""
+msgstr "Обновление отключено"
 
 #: var/www/html/coinpayments_ipn.php:8
 msgid "CoinPayments disabled"
-msgstr ""
+msgstr "CoinPayments отключён"
 
 #: var/www/html/coinpayments_ipn.php:11
 msgid "No HMAC signature sent"
-msgstr ""
+msgstr "Подпись HMAC не отправлена"
 
 #: var/www/html/coinpayments_ipn.php:15
 msgid "No Merchant ID passed"
-msgstr ""
+msgstr "Не передан идентификатор продавца"
 
 #: var/www/html/coinpayments_ipn.php:18
 msgid "Invalid Merchant ID"
-msgstr ""
+msgstr "Недействительный идентификатор продавца"
 
 #: var/www/html/coinpayments_ipn.php:22
 msgid "Error reading POST data"
-msgstr ""
+msgstr "Ошибка при чтении данных POST"
 
 #: var/www/html/coinpayments_ipn.php:26
 msgid "HMAC signature does not match"
-msgstr ""
+msgstr "Подпись HMAC не совпадает"
 
 #: var/www/html/upgrade.php:13
 msgid "Hosting - Upgrade account"
-msgstr ""
+msgstr "Хостинг — повышение тарифа аккаунта"
 
 #: var/www/html/upgrade.php:17
 msgid "An error occurred talking to coinpayments"
-msgstr ""
+msgstr "Ошибка при обращении к CoinPayments"
 
 #: var/www/html/upgrade.php:22
 msgid "Desired upgrade"
-msgstr ""
+msgstr "Желаемое обновление"
 
 #: var/www/html/upgrade.php:34
 msgid "Desired payment currency"
-msgstr ""
+msgstr "Желаемая валюта платежа"
 
 #: var/www/html/upgrade.php:45
 msgid "Pay now"
-msgstr ""
+msgstr "Оплатить сейчас"
 
 #: var/www/html/upgrade.php:52
 msgid "Sorry, looks like you didn't select a valid upgrade."
-msgstr ""
+msgstr "Извините, похоже, вы выбрали недопустимый вариант обновления."
 
 #: var/www/html/upgrade.php:54
 msgid "Sorry, looks like you didn't select a valid payment currency."
@@ -277,7 +297,7 @@ msgstr ""
 #: var/www/html/upgrade.php:61
 #, php-format
 msgid "Please pay %1$s to %2$s"
-msgstr ""
+msgstr "Пожалуйста, переведите %1$s на %2$s"
 
 #: var/www/html/upgrade.php:62
 msgid "QR Code"
@@ -288,45 +308,47 @@ msgid ""
 "Once paid, it can take a while until the upgrade is applied to your account. "
 "Usually within an hour."
 msgstr ""
+"После оплаты применение обновления к вашей учётной записи может занять "
+"некоторое время. Обычно это происходит в течение часа."
 
 #: var/www/html/upgrade.php:68 var/www/html/files.php:357
 #: var/www/html/password.php:64 var/www/html/pgp.php:79
 msgid "Go back to dashboard"
-msgstr ""
+msgstr "Вернуться к панели управления"
 
 #: var/www/html/files.php:12
 msgid "No Connection to SFTP server!"
-msgstr ""
+msgstr "Нет подключения к SFTP-серверу!"
 
 #: var/www/html/files.php:267
 #, php-format
 msgid "FileManager - Index of %s"
-msgstr ""
+msgstr "FileManager — содержимое %s"
 
 #: var/www/html/files.php:270
 #, php-format
 msgid "Index of %s"
-msgstr ""
+msgstr "Содержимое %s"
 
 #: var/www/html/files.php:272
 msgid "Upload up to 1GB and up to 100 files at once"
-msgstr ""
+msgstr "Загружайте до 1 ГБ и до 100 файлов за раз"
 
 #: var/www/html/files.php:272
 msgid "Upload"
-msgstr ""
+msgstr "Загрузить"
 
 #: var/www/html/files.php:291
 msgid "Create directory"
-msgstr ""
+msgstr "Создать папку"
 
 #: var/www/html/files.php:292
 msgid "Create file"
-msgstr ""
+msgstr "Создать файл"
 
 #: var/www/html/files.php:293
 msgid "Filename"
-msgstr ""
+msgstr "Имя файла"
 
 #: var/www/html/files.php:295 var/www/html/files.php:315
 #: var/www/html/admin.php:71 var/www/html/admin.php:91
@@ -339,7 +361,7 @@ msgstr "Удалить"
 #: var/www/html/files.php:296 var/www/html/files.php:316
 #: var/www/html/files.php:390
 msgid "Rename"
-msgstr ""
+msgstr "Переименовать"
 
 #: var/www/html/files.php:297 var/www/html/files.php:317
 #: var/www/html/admin.php:71
@@ -348,56 +370,56 @@ msgstr "Редактировать"
 
 #: var/www/html/files.php:298 var/www/html/files.php:318
 msgid "Unzip"
-msgstr ""
+msgstr "Распаковать"
 
 #: var/www/html/files.php:301
 msgid "File"
-msgstr ""
+msgstr "Файл"
 
 #: var/www/html/files.php:302
 msgid "Last Modified"
-msgstr ""
+msgstr "Дата изменения"
 
 #: var/www/html/files.php:303
 msgid "Size"
-msgstr ""
+msgstr "Размер"
 
 #: var/www/html/files.php:306
 msgid "Parent Directory"
-msgstr ""
+msgstr "Родительский каталог"
 
 #: var/www/html/files.php:346
 msgid "FileManager - 404 Not Found"
-msgstr ""
+msgstr "Файловый менеджер — 404: не найдено"
 
 #: var/www/html/files.php:347
 #, php-format
 msgid "The requested file %s was not found on your account."
-msgstr ""
+msgstr "Запрошенный файл %s не найден в вашей учетной записи."
 
 #: var/www/html/files.php:348
 msgid "Go back to home directory"
-msgstr ""
+msgstr "Вернуться в домашний каталог"
 
 #: var/www/html/files.php:354
 msgid "FileManager - Login"
-msgstr ""
+msgstr "Файловый менеджер — вход"
 
 #: var/www/html/files.php:356
 msgid "Please type in your system account password:"
-msgstr ""
+msgstr "Введите пароль системной учетной записи:"
 
 #: var/www/html/files.php:381
 msgid "FileManager - Rename file"
-msgstr ""
+msgstr "Файловый менеджер — переименование файла"
 
 #: var/www/html/files.php:391 var/www/html/files.php:411
 msgid "Go back"
-msgstr ""
+msgstr "Вернуться"
 
 #: var/www/html/files.php:397
 msgid "FileManager - Edit file"
-msgstr ""
+msgstr "Файловый менеджер — редактирование файла"
 
 #: var/www/html/files.php:410 var/www/html/admin.php:191
 #: var/www/html/admin.php:201 var/www/html/home.php:200
@@ -411,25 +433,30 @@ msgstr "Неправильный 2FA-код"
 
 #: var/www/html/login.php:36
 msgid "Error: username may not be empty."
-msgstr ""
+msgstr "Ошибка: имя пользователя не может быть пустым."
 
 #: var/www/html/login.php:56
 msgid "Error: Your account is pending admin approval. Please try again later."
 msgstr ""
+"Ошибка: ваша учетная запись ожидает одобрения администратора. Повторите "
+"попытку позже."
 
 #: var/www/html/login.php:58
 msgid "Error: Your account is pending creation. Please try again in a minute."
 msgstr ""
+"Ошибка: ваша учетная запись ожидает создания. Повторите попытку через минуту."
 
 #: var/www/html/login.php:62
 msgid "Error: wrong password."
-msgstr ""
+msgstr "Ошибка: неверный пароль."
 
 #: var/www/html/login.php:66
 msgid ""
 "Error: username was not found. If you forgot it, you can enter youraccount."
 "onion instead."
 msgstr ""
+"Ошибка: имя пользователя не найдено. Если вы забыли его, вместо этого можно "
+"ввести youraccount.onion."
 
 #: var/www/html/login.php:86 var/www/html/login.php:130
 #: var/www/html/admin.php:24 var/www/common.php:1058
@@ -453,211 +480,214 @@ msgstr ""
 
 #: var/www/html/login.php:108 var/www/html/pgp.php:62
 msgid "Confirm"
-msgstr ""
+msgstr "Подтвердить"
 
 #: var/www/html/login.php:110
 msgid "Don't have the private key at hand?"
-msgstr ""
+msgstr "У вас нет под рукой закрытого ключа?"
 
 #: var/www/html/login.php:110 var/www/html/admin.php:39 var/www/common.php:1086
 msgid "Logout"
-msgstr ""
+msgstr "Выйти"
 
 #: var/www/html/login.php:117
 msgid "Hosting - Login"
-msgstr ""
+msgstr "Хостинг — вход"
 
 #: var/www/html/login.php:123 var/www/html/admin.php:50
 #: var/www/html/admin.php:88 var/www/html/home.php:281
 #: var/www/html/register.php:119
 msgid "Username"
-msgstr ""
+msgstr "Имя пользователя"
 
 #: var/www/html/login.php:128 var/www/html/admin.php:22
 #: var/www/html/register.php:122
 msgid "Password"
-msgstr ""
+msgstr "Пароль"
 
 #: var/www/html/login.php:132 var/www/html/admin.php:31
 msgid ""
 "If you disabled cookies, please re-enable them. You can't log in without!"
 msgstr ""
+"Если вы отключили cookie, включите их снова. Без них войти не получится!"
 
 #: var/www/html/password.php:14 var/www/html/password.php:16
 #: var/www/html/admin.php:29 var/www/html/delete.php:10
 msgid "Wrong password!"
-msgstr ""
+msgstr "Неверный пароль!"
 
 #: var/www/html/password.php:22
 msgid "Successfully changed account password."
-msgstr ""
+msgstr "Пароль учетной записи успешно изменен."
 
 #: var/www/html/password.php:27
 msgid ""
 "Successfully changed system account password, change will take effect within "
 "the next minute."
 msgstr ""
+"Пароль системной учетной записи успешно изменен. Изменения вступят в силу в "
+"течение следующей минуты."
 
 #: var/www/html/password.php:32
 msgid "Successfully changed sql password."
-msgstr ""
+msgstr "Пароль SQL успешно изменен."
 
 #: var/www/html/password.php:34
 msgid "Couldn't update password: Unknown reset type."
-msgstr ""
+msgstr "Не удалось обновить пароль: неизвестный тип сброса."
 
 #: var/www/html/password.php:39 var/www/common.php:1089
 msgid "Change password"
-msgstr ""
+msgstr "Изменить пароль"
 
 #: var/www/html/password.php:42
 msgid "Reset type:"
-msgstr ""
+msgstr "Тип сброса:"
 
 #: var/www/html/password.php:47
 msgid "Account"
-msgstr ""
+msgstr "Учетная запись"
 
 #: var/www/html/password.php:52
 msgid "System account"
-msgstr ""
+msgstr "Системная учетная запись"
 
 #: var/www/html/password.php:57
 msgid "MySQL"
-msgstr ""
+msgstr "MySQL"
 
 #: var/www/html/password.php:59
 msgid "Account password:"
-msgstr ""
+msgstr "Пароль учетной записи:"
 
 #: var/www/html/password.php:60
 msgid "New password:"
-msgstr ""
+msgstr "Новый пароль:"
 
 #: var/www/html/password.php:61
 msgid "Confirm password:"
-msgstr ""
+msgstr "Подтвердите пароль:"
 
 #: var/www/html/password.php:62
 msgid "Reset"
-msgstr ""
+msgstr "Сбросить"
 
 #: var/www/html/admin.php:9
 msgid "Admin panel"
-msgstr ""
+msgstr "Панель администратора"
 
 #: var/www/html/admin.php:11
 msgid "Hosting - Admin panel"
-msgstr ""
+msgstr "Хостинг — панель администратора"
 
 #: var/www/html/admin.php:37
 #, php-format
 msgid "Approve pending sites (%s)"
-msgstr ""
+msgstr "Одобрить сайты, ожидающие подтверждения (%s)"
 
 #: var/www/html/admin.php:39
 msgid "List of accounts"
-msgstr ""
+msgstr "Список учетных записей"
 
 #: var/www/html/admin.php:39
 msgid "Delete accounts"
-msgstr ""
+msgstr "Удалить учетные записи"
 
 #: var/www/html/admin.php:39
 msgid "Suspend hidden services"
-msgstr ""
+msgstr "Приостановить работу скрытых сервисов"
 
 #: var/www/html/admin.php:39
 msgid "Edit hidden services"
-msgstr ""
+msgstr "Редактировать скрытые сервисы"
 
 #: var/www/html/admin.php:41
 msgid "Welcome to the admin panel!"
-msgstr ""
+msgstr "Добро пожаловать в панель администратора!"
 
 #: var/www/html/admin.php:50 var/www/html/admin.php:88
 #: var/www/html/home.php:179 var/www/html/home.php:228
 #: var/www/html/home.php:259
 msgid "Action"
-msgstr ""
+msgstr "Действие"
 
 #: var/www/html/admin.php:71 var/www/html/admin.php:128
 msgid "Suspend"
-msgstr ""
+msgstr "Приостановить"
 
 #: var/www/html/admin.php:82
 msgid "Successfully approved"
-msgstr ""
+msgstr "Успешно одобрено"
 
 #: var/www/html/admin.php:88
 msgid "Onion address"
-msgstr ""
+msgstr "Onion-адрес"
 
 #: var/www/html/admin.php:91
 msgid "Approve"
-msgstr ""
+msgstr "Одобрить"
 
 #: var/www/html/admin.php:96
 msgid "Delete accounts:"
-msgstr ""
+msgstr "Удалить аккаунты:"
 
 #: var/www/html/admin.php:99 var/www/html/admin.php:125
 #: var/www/html/admin.php:152
 msgid "Onion address:"
-msgstr ""
+msgstr "Onion-адрес:"
 
 #: var/www/html/admin.php:112
 msgid "Successfully queued for deletion!"
-msgstr ""
+msgstr "Успешно добавлено в очередь на удаление!"
 
 #: var/www/html/admin.php:114 var/www/html/admin.php:141
 #: var/www/html/admin.php:203
 msgid "Onion address not hosted by us!"
-msgstr ""
+msgstr "Наш сервис не обслуживает этот onion-адрес!"
 
 #: var/www/html/admin.php:117 var/www/html/admin.php:144
 #: var/www/html/admin.php:206
 msgid "Invalid onion address!"
-msgstr ""
+msgstr "Недействительный onion-адрес!"
 
 #: var/www/html/admin.php:122
 msgid "Suspend hidden service:"
-msgstr ""
+msgstr "Приостановить скрытый сервис:"
 
 #: var/www/html/admin.php:138
 msgid "Successfully queued for suspension!"
-msgstr ""
+msgstr "Успешно добавлено в очередь на приостановку!"
 
 #: var/www/html/admin.php:149
 msgid "Edit hidden service:"
-msgstr ""
+msgstr "Изменить скрытый сервис:"
 
 #: var/www/html/admin.php:183
 msgid "Changes successfully saved!"
-msgstr ""
+msgstr "Изменения успешно сохранены!"
 
 #: var/www/html/admin.php:191 var/www/html/home.php:179
 msgid "Onion"
-msgstr ""
+msgstr "Onion"
 
 #: var/www/html/admin.php:191 var/www/html/admin.php:195
 #: var/www/html/admin.php:198 var/www/html/home.php:179
 #: var/www/html/home.php:193 var/www/html/home.php:196
 #: var/www/html/home.php:228 var/www/html/home.php:237
 msgid "Enabled"
-msgstr ""
+msgstr "Включено"
 
 #: var/www/html/admin.php:191 var/www/html/home.php:179
 msgid "SMTP enabled"
-msgstr ""
+msgstr "SMTP включён"
 
 #: var/www/html/admin.php:191 var/www/html/home.php:179
 msgid "Nr. of intros"
-msgstr ""
+msgstr "Количество интро"
 
 #: var/www/html/admin.php:191 var/www/html/home.php:179
 msgid "Max streams per rend circuit"
-msgstr ""
+msgstr "Максимальное число потоков на цепь рандеву"
 
 #: var/www/html/faq.php:4 var/www/common.php:1060
 msgid "FAQ"
@@ -665,7 +695,7 @@ msgstr "FAQ(ЧаВо)"
 
 #: var/www/html/faq.php:6
 msgid "Hosting - FAQ"
-msgstr ""
+msgstr "Хостинг — FAQ"
 
 #: var/www/html/faq.php:9
 msgid "Question"
@@ -678,6 +708,7 @@ msgstr "Ответ"
 #: var/www/html/faq.php:10
 msgid "Your rules are so strict. Can't you make an exception for my site?"
 msgstr ""
+"У вас такие строгие правила. Не можете сделать исключение для моего сайта?"
 
 #: var/www/html/faq.php:10
 msgid ""
@@ -686,10 +717,14 @@ msgid ""
 "have to for every other site as well which is the same as if the rules "
 "didn't exist."
 msgstr ""
+"Нет, я не буду делать исключения ни для каких сайтов, и меня нельзя "
+"подкупить, предложив деньги. Если я начну делать исключение для вашего "
+"сайта, мне придётся делать это и для всех остальных сайтов, а это всё равно "
+"что правил вообще не было бы."
 
 #: var/www/html/faq.php:11
 msgid "I have an .htaccess file, but it doesn't work. How can I fix it?"
-msgstr ""
+msgstr "У меня есть файл .htaccess, но он не работает. Как это исправить?"
 
 #: var/www/html/faq.php:11
 #, php-format
@@ -700,10 +735,16 @@ msgid ""
 "a> and tell me your sites address where the .htaccess file is. I will then "
 "check your .htaccess and convert the rules to NginX rules and apply those."
 msgstr ""
+"Файлы .htaccess предназначены для веб-серверов Apache2. Мой сервер работает "
+"на NginX, который намного быстрее, поскольку использует статические файлы "
+"конфигурации и не читает файлы вроде .htaccess во время работы. Вы можете <a "
+"href=\"%s\">связаться со мной</a> и сообщить адрес сайта, на котором "
+"находится файл .htaccess. Я проверю его, преобразую правила в правила NginX "
+"и применю их."
 
 #: var/www/html/faq.php:12
 msgid "I just uploaded my page, but it's broken. HELP!"
-msgstr ""
+msgstr "Я только что загрузил свою страницу, но она не работает. ПОМОГИТЕ!"
 
 #: var/www/html/faq.php:12
 #, php-format
@@ -712,18 +753,22 @@ msgid ""
 "located in an .htaccess file or are mentioned in a README file. Just <a "
 "href=\"%s\">contact me</a> in this case. Also see the previous question."
 msgstr ""
+"Скорее всего, на вашем сайте используются правила перенаправления, которые "
+"обычно находятся в файле .htaccess или описаны в файле README. В таком "
+"случае просто <a href=\"%s\">свяжитесь со мной</a>. Также см. предыдущий "
+"вопрос."
 
 #: var/www/html/faq.php:13
 msgid "Can I host a porn site?"
-msgstr ""
+msgstr "Можно ли разместить порносайт?"
 
 #: var/www/html/faq.php:13
 msgid "Yes as long as your content is legal you may upload adult content."
-msgstr ""
+msgstr "Да, если ваш контент легален, вы можете загружать контент для взрослых."
 
 #: var/www/html/faq.php:14
 msgid "What is the directory structure for when I connect via sftp?"
-msgstr ""
+msgstr "Как устроена структура каталогов при подключении по sftp?"
 
 #: var/www/html/faq.php:14
 msgid ""
@@ -738,12 +783,24 @@ msgid ""
 "authorized_keys in this folder, you can authenticate to sftp using your ssh "
 "key, without a password"
 msgstr ""
+"На сервере для вашей учётной записи есть несколько каталогов:<br><b>Maildir</"
+"b> — используется для хранения почты (не трогайте его)<br><b>data</b> — "
+"здесь можно хранить данные приложения, которые не должны быть доступны через "
+"ваш сайт. Например, файлы конфигурации или базы данных.<br><b>tmp</b> — всё, "
+"что сохранено здесь, автоматически удаляется примерно через 24 часа<br><b>"
+"www</b> — сюда нужно загружать сайт; после этого он станет доступен по "
+"вашему домену.<br><b>logs</b> — здесь находятся журналы веб-сервера<br><b>"
+".ssh</b> — загрузив в этот каталог свой открытый ключ SSH под именем "
+"authorized_keys, вы сможете подключаться к sftp с помощью ключа SSH без "
+"пароля"
 
 #: var/www/html/faq.php:15
 msgid ""
 "My application is very ressource intensive, or I want to host a different "
 "service e.g. my own tor relay. Can you get me a VPS?"
 msgstr ""
+"Моё приложение потребляет очень много ресурсов, или я хочу разместить другую "
+"службу, например собственный узел Tor. Можете предоставить мне VPS?"
 
 #: var/www/html/faq.php:15
 #, php-format
@@ -754,11 +811,19 @@ msgid ""
 "managed VPS hosting. However, this will not be for free. It depends on which "
 "server you want me to get. For details, <a href=\"%s\">contact me</a>"
 msgstr ""
+"Да, если у вас есть особые требования, вам нужен выделенный VPS для "
+"приложения или вы просто хотите анонимно поддержать сеть Tor (или другие "
+"сети), не занимаясь настройкой сервера и прочим, я могу предложить вам "
+"управляемый VPS-хостинг. Однако это будет платная услуга. Всё зависит от "
+"того, какой сервер вы хотите, чтобы я предоставил. За подробностями <a "
+"href=\"%s\">свяжитесь со мной</a>"
 
 #: var/www/html/faq.php:16
 msgid ""
 "I want to also publish my site on clearnet. Can you offer a clearnet relay?"
 msgstr ""
+"Я также хочу опубликовать свой сайт в clearnet. Можете предоставить узел для "
+"clearnet?"
 
 #: var/www/html/faq.php:16
 #, php-format
@@ -769,11 +834,18 @@ msgid ""
 "href=\"%2$s\">contact me</a> for setting up an SSL certificate for your "
 "domain."
 msgstr ""
+"Да, я могу предоставить вам бесплатный поддомен %1$s, который можно "
+"настроить в панели управления. Или, если у вас есть собственный домен, вы "
+"можете использовать его: укажите в настройках DNS IP-адреса, приведённые в "
+"панели управления, и <a href=\"%2$s\">свяжитесь со мной</a>, чтобы настроить "
+"SSL-сертификат для вашего домена."
 
 #: var/www/html/faq.php:17
 msgid ""
 "I'm using CloudFlare, but when I open my site, it shows too many redirects."
 msgstr ""
+"Я использую CloudFlare, но при открытии сайта появляется сообщение о слишком "
+"большом количестве перенаправлений."
 
 #: var/www/html/faq.php:17
 msgid ""
@@ -787,66 +859,86 @@ msgid ""
 "SSL. Change the setting from Flexible to Full, which makes CloudFlare use a "
 "secure https:// connection when talking to my server."
 msgstr ""
+"По умолчанию CloudFlare отправляет незашифрованные запросы на сервер, но мой "
+"сервер сообщает всем клиентам, которые пытаются установить небезопасное "
+"соединение, что нужно перейти на безопасное соединение и использовать "
+"https:// вместо http://. CloudFlare просто передаёт это перенаправление "
+"клиенту, который снова запрашивает то же самое у CloudFlare, но CloudFlare "
+"по-прежнему подключается к моему серверу через небезопасное соединение "
+"http://. Чтобы это исправить, откройте панель управления CloudFlare и "
+"измените настройки домена. В разделе \"Crypto\" находятся настройки SSL. "
+"Измените режим с Flexible на Full: тогда CloudFlare будет использовать "
+"безопасное соединение https:// при подключении к моему серверу."
 
 #: var/www/html/pgp.php:4 var/www/common.php:1088
 msgid "PGP 2FA"
-msgstr ""
+msgstr "PGP 2FA"
 
 #: var/www/html/pgp.php:17
 msgid "There was an error importing the key"
-msgstr ""
+msgstr "При импорте ключа произошла ошибка"
 
 #: var/www/html/pgp.php:27
 msgid "Sorry, the code was incorrect"
-msgstr ""
+msgstr "Извините, код неверный"
 
 #: var/www/html/pgp.php:38
 msgid "Yay, PGP based 2FA is enabled!"
-msgstr ""
+msgstr "Ура, двухфакторная аутентификация на основе PGP включена!"
 
 #: var/www/html/pgp.php:48
 msgid ""
 "Sorry, this key can't be used to encrypt a message to you. Your key may have "
 "expired or has been revoked."
 msgstr ""
+"Извините, этот ключ нельзя использовать для шифрования сообщений для вас. "
+"Возможно, срок действия вашего ключа истёк или он был отозван."
 
 #: var/www/html/pgp.php:56
 msgid ""
 "To enable 2FA, please enter the following code to confirm ownership of your "
 "key:"
 msgstr ""
+"Чтобы включить двухфакторную аутентификацию, введите следующий код, чтобы "
+"подтвердить, что ключ принадлежит вам:"
 
 #: var/www/html/pgp.php:57
 msgid ""
 "To enable 2FA using your PGP key, please decrypt the following PGP encrypted "
 "message and confirm the code:"
 msgstr ""
+"Чтобы включить двухфакторную аутентификацию с помощью ключа PGP, расшифруйте "
+"следующее зашифрованное сообщение PGP и подтвердите код:"
 
 #: var/www/html/pgp.php:71
 msgid "Add your PGP key for more security features like 2FA:"
 msgstr ""
+"Добавьте ключ PGP, чтобы получить доступ к дополнительным функциям "
+"безопасности, например к двухфакторной аутентификации:"
 
 #: var/www/html/pgp.php:76
 msgid "Update PGP key"
-msgstr ""
+msgstr "Обновить ключ PGP"
 
 #: var/www/html/delete.php:22
 msgid ""
 "This will delete your account and all data associated with it. It can't be "
 "un-done. Are you sure?"
 msgstr ""
+"Это приведёт к удалению вашей учётной записи и всех связанных с ней данных. "
+"Это действие нельзя отменить. Вы уверены?"
 
 #: var/www/html/delete.php:25
 msgid "Enter your account password to confirm"
-msgstr ""
+msgstr "Введите пароль своей учётной записи для подтверждения"
 
 #: var/www/html/delete.php:28
 msgid "No, don't delete."
-msgstr ""
+msgstr "Нет, не удалять."
 
 #: var/www/html/home.php:16
 msgid "Delete database"
-msgstr ""
+msgstr "Удалить базу данных"
 
 #: var/www/html/home.php:18
 #, php-format
@@ -854,18 +946,20 @@ msgid ""
 "This will delete your database %s and all data associated with it. It can't "
 "be un-done. Are you sure?"
 msgstr ""
+"Это приведёт к удалению вашей базы данных %s и всех связанных с ней данных. "
+"Это действие нельзя отменить. Вы уверены?"
 
 #: var/www/html/home.php:21 var/www/html/home.php:42 var/www/html/home.php:118
 msgid "Yes, delete"
-msgstr ""
+msgstr "Да, удалить"
 
 #: var/www/html/home.php:23 var/www/html/home.php:44 var/www/html/home.php:120
 msgid "No, don't delete"
-msgstr ""
+msgstr "Нет, не удалять"
 
 #: var/www/html/home.php:37
 msgid "Delete onion domain"
-msgstr ""
+msgstr "Удалить onion-домен"
 
 #: var/www/html/home.php:39
 #, php-format
@@ -873,14 +967,16 @@ msgid ""
 "This will delete your onion domain %s and all data asociated with it. It "
 "can't be un-done. Are you sure?"
 msgstr ""
+"Это приведёт к удалению вашего onion-домена %s и всех связанных с ним "
+"данных. Это действие нельзя отменить. Вы уверены?"
 
 #: var/www/html/home.php:65 var/www/html/register.php:72
 msgid "Error onion already exists."
-msgstr ""
+msgstr "Ошибка: onion-домен уже существует."
 
 #: var/www/html/home.php:113
 msgid "Delete domain"
-msgstr ""
+msgstr "Удалить домен"
 
 #: var/www/html/home.php:115
 #, php-format
@@ -888,71 +984,73 @@ msgid ""
 "This will delete your domain %s and all data asociated with it. It can't be "
 "un-done. Are you sure?"
 msgstr ""
+"Это приведёт к удалению вашего домена %s и всех связанных с ним данных. Это "
+"действие нельзя отменить. Вы уверены?"
 
 #: var/www/html/home.php:171 var/www/common.php:1087
 msgid "Dashboard"
-msgstr ""
+msgstr "Панель управления"
 
 #: var/www/html/home.php:176
 #, php-format
 msgid "Enter system account password to check your %s mail:"
-msgstr ""
+msgstr "Введите пароль системной учётной записи, чтобы проверить почту %s:"
 
 #: var/www/html/home.php:176
 msgid "Login to webmail"
-msgstr ""
+msgstr "Войти в веб-почту"
 
 #: var/www/html/home.php:177
 msgid "Onion domains"
-msgstr ""
+msgstr "Onion-домены"
 
 #: var/www/html/home.php:179
 msgid "Private key"
-msgstr ""
+msgstr "Приватный ключ"
 
 #: var/www/html/home.php:189
 msgid "Show private key"
-msgstr ""
+msgstr "Показать приватный ключ"
 
 #: var/www/html/home.php:203 var/www/html/home.php:242
 msgid "Unavailable"
-msgstr ""
+msgstr "Недоступно"
 
 #: var/www/html/home.php:209
 msgid "Add additional hidden service:"
-msgstr ""
+msgstr "Добавить дополнительный скрытый сервис:"
 
 #: var/www/html/home.php:212 var/www/html/register.php:150
 msgid "Random v3 Address"
-msgstr ""
+msgstr "Случайный адрес v3"
 
 #: var/www/html/home.php:215 var/www/html/register.php:151
 msgid "Random v2 Address"
-msgstr ""
+msgstr "Случайный адрес v2"
 
 #: var/www/html/home.php:218 var/www/html/register.php:152
 msgid "Custom private key"
-msgstr ""
+msgstr "Пользовательский приватный ключ"
 
 #: var/www/html/home.php:222
 msgid "Add onion"
-msgstr ""
+msgstr "Добавить onion"
 
 #: var/www/html/home.php:226
 msgid "Clearnet domains"
-msgstr ""
+msgstr "Домены clearnet"
 
 #: var/www/html/home.php:228
 msgid "Domain"
-msgstr ""
+msgstr "Домен"
 
 #: var/www/html/home.php:248
 msgid "Add additional domain:"
-msgstr ""
+msgstr "Добавить дополнительный домен:"
 
 #: var/www/html/home.php:252
 msgid "Add domain"
-msgstr ""
+msgstr "Добавить домен"
 
 #: var/www/html/home.php:255
 #, php-format
@@ -962,30 +1060,34 @@ msgid ""
 "settings, <a href=\"%3$s\" target=\"_blank\">contact me</a> to configure the "
 "SSL certificate. You may also use any subdomain of %4$s"
 msgstr ""
+"Чтобы включить домен clearnet, измените настройки DNS и укажите %1$s в "
+"качестве A-записи и %2$s в качестве AAAA-записи. После изменения настроек "
+"DNS <a href=\"%3$s\" target=\"_blank\">свяжитесь со мной</a>, чтобы "
+"настроить SSL-сертификат. Также можно использовать любой поддомен домена %4$s"
 
 #: var/www/html/home.php:257
 msgid "MySQL Database"
-msgstr ""
+msgstr "База данных MySQL"
 
 #: var/www/html/home.php:259
 msgid "Database"
-msgstr ""
+msgstr "База данных"
 
 #: var/www/html/home.php:259 var/www/html/home.php:281
 msgid "Host"
-msgstr ""
+msgstr "Хост"
 
 #: var/www/html/home.php:259
 msgid "User"
-msgstr ""
+msgstr "Пользователь"
 
 #: var/www/html/home.php:274
 msgid "Add new database"
-msgstr ""
+msgstr "Добавить новую базу данных"
 
 #: var/www/html/home.php:277
 msgid "Change MySQL password"
-msgstr ""
+msgstr "Изменить пароль MySQL"
 
 #: var/www/html/home.php:278
 #, php-format
@@ -994,62 +1096,67 @@ msgid ""
 "href=\"/adminer/?username=%s\" target=\"_blank\">Adminer</a> for web based "
 "database administration."
 msgstr ""
+"Вы можете использовать <a href=\"/phpmyadmin/\" target=\"_blank\">"
+"PHPMyAdmin</a> и <a href=\"/adminer/?username=%s\" target=\"_blank\">"
+"Adminer</a> для управления базами данных через веб-интерфейс."
 
 #: var/www/html/home.php:279
 msgid "System Account"
-msgstr ""
+msgstr "Системная учетная запись"
 
 #: var/www/html/home.php:281
 msgid "SFTP Port"
-msgstr ""
+msgstr "Порт SFTP"
 
 #: var/www/html/home.php:281
 msgid "POP3 Port"
-msgstr ""
+msgstr "Порт POP3"
 
 #: var/www/html/home.php:281
 msgid "IMAP Port"
-msgstr ""
+msgstr "Порт IMAP"
 
 #: var/www/html/home.php:281
 msgid "SMTP port"
-msgstr ""
+msgstr "Порт SMTP"
 
 #: var/www/html/home.php:288
 msgid "Change system account password"
-msgstr ""
+msgstr "Изменить пароль системной учетной записи"
 
 #: var/www/html/home.php:289
 msgid ""
 "You can use the <a target=\"_blank\" href=\"files.php\">FileManager</a> for "
 "web based file management."
 msgstr ""
+"Вы можете использовать <a target=\"_blank\" href=\"files.php\">Файловый "
+"менеджер</a> для управления файлами через веб-интерфейс."
 
 #: var/www/html/home.php:297
 #, php-format
 msgid "%1$d of %2$d - %3$f%%"
-msgstr ""
+msgstr "%1$d из %2$d — %3$f%%"
 
 #: var/www/html/home.php:299
 msgid "Your disk usage:"
-msgstr ""
+msgstr "Использование дискового пространства:"
 
 #: var/www/html/home.php:299 var/www/html/home.php:300
 #, php-format
 msgid "%s (updated hourly)"
-msgstr ""
+msgstr "%s (обновляется каждый час)"
 
 #: var/www/html/home.php:299 var/www/html/home.php:300
 msgid "Upgrade"
-msgstr ""
+msgstr "Перейти на более высокий тариф"
 
 #: var/www/html/home.php:300
 msgid "Your file number usage:"
-msgstr ""
+msgstr "Количество использованных файлов:"
 
 #: var/www/html/home.php:301
 msgid "Logs"
-msgstr ""
+msgstr "Журналы"
 
 #: var/www/html/home.php:303
 msgid "Date"
@@ -1057,52 +1164,57 @@ msgstr "Дата"
 
 #: var/www/html/home.php:304
 msgid "Today"
-msgstr ""
+msgstr "Сегодня"
 
 #: var/www/html/home.php:305
 msgid "Yesterday"
-msgstr ""
+msgstr "Вчера"
 
 #: var/www/html/register.php:9 var/www/html/register.php:158
 #: var/www/common.php:1057
 msgid "Register"
-msgstr ""
+msgstr "Регистрация"
 
 #: var/www/html/register.php:11
 msgid "Hosting - Register"
-msgstr ""
+msgstr "Хостинг — Регистрация"
 
 #: var/www/html/register.php:37
 msgid "Error: password empty."
-msgstr ""
+msgstr "Ошибка: пароль не указан."
 
 #: var/www/html/register.php:40
 msgid "Error: password confirmation does not match."
-msgstr ""
+msgstr "Ошибка: подтверждение пароля не совпадает."
 
 #: var/www/html/register.php:43
 msgid "Error: username empty."
-msgstr ""
+msgstr "Ошибка: имя пользователя не указано."
 
 #: var/www/html/register.php:46
 msgid ""
 "Error: username may only contain characters that are in the rage of a-z "
 "(lower case) - . _ and 0-9."
 msgstr ""
+"Ошибка: имя пользователя может содержать только строчные латинские буквы a-"
+"z, символы -, . и _ и цифры 0-9."
 
 #: var/www/html/register.php:49
 msgid "Error: username may not be longer than 50 characters."
-msgstr ""
+msgstr "Ошибка: имя пользователя не может быть длиннее 50 символов."
 
 #: var/www/html/register.php:55
 msgid "Error: this username is already registered."
-msgstr ""
+msgstr "Ошибка: это имя пользователя уже зарегистрировано."
 
 #: var/www/html/register.php:95
 msgid ""
 "To prevent abuse a site can only be registered every 60 seconds, but one has "
 "already been registered within the last 60 seconds. Please try again."
 msgstr ""
+"В целях предотвращения злоупотреблений сайт можно регистрировать не чаще "
+"одного раза в 60 секунд, однако за последние 60 секунд сайт уже был "
+"зарегистрирован. Повторите попытку."
 
 #: var/www/html/register.php:114
 #, php-format
@@ -1111,30 +1223,32 @@ msgid ""
 "minute until the changes have been processed. You can then <a href=\"login."
 "php\">login</a>."
 msgstr ""
+"Ваш onion-домен %s успешно создан. Подождите до одной минуты, пока изменения "
+"будут обработаны. После этого вы сможете <a href=\"login.php\">войти</a>."
 
 #: var/www/html/register.php:123
 msgid "Confirm password"
-msgstr ""
+msgstr "Подтвердите пароль"
 
 #: var/www/html/register.php:137
 msgid "PHP version"
-msgstr ""
+msgstr "Версия PHP"
 
 #: var/www/html/register.php:138
 msgid "None"
-msgstr ""
+msgstr "Нет"
 
 #: var/www/html/register.php:147
 msgid "Publish site on list of hosted sites"
-msgstr ""
+msgstr "Опубликовать сайт в списке размещённых сайтов"
 
 #: var/www/html/register.php:148
 msgid "Enable autoindex (listing of files)"
-msgstr ""
+msgstr "Включить автоиндекс (список файлов)"
 
 #: var/www/html/register.php:149
 msgid "Type of hidden service:"
-msgstr ""
+msgstr "Тип скрытого сервиса:"
 
 #: var/www/html/register.php:157
 #, php-format
@@ -1147,19 +1261,19 @@ msgstr ""
 
 #: var/www/setup.php:13 var/www/setup.php:16
 msgid "Error: No database connection!"
-msgstr ""
+msgstr "Ошибка: нет подключения к базе данных!"
 
 #: var/www/setup.php:36
 msgid "Database and files have successfully been set up"
-msgstr ""
+msgstr "База данных и файлы успешно настроены"
 
 #: var/www/setup.php:287
 msgid "Updating chroots, this might take a while…"
-msgstr ""
+msgstr "Обновление chroot-окружений, это может занять некоторое время…"
 
 #: var/www/setup.php:307
 msgid "Suspended"
-msgstr ""
+msgstr "Приостановлен"
 
 #: var/www/setup.php:307
 #, php-format
@@ -1167,6 +1281,8 @@ msgid ""
 "This domain has been suspended due to violation of <a href=\"%s\">hosting "
 "rules</a>."
 msgstr ""
+"Этот домен был приостановлен из-за нарушения <a href=\"%s\">правил хостинга</"
+"a>."
 
 #: var/www/setup.php:387
 #, php-format
@@ -1174,32 +1290,34 @@ msgid ""
 "Successfully added new instance %1$s. Don't forget to add %2$s as allowed "
 "user to your firewall rules in /etc/rc.local"
 msgstr ""
+"Новый экземпляр %1$s успешно добавлен. Не забудьте добавить %2$s в список "
+"разрешённых пользователей в правилах брандмауэра в /etc/rc.local"
 
 #: var/www/setup.php:421
 msgid "Done - Database and files have been updated to the latest version :)"
-msgstr ""
+msgstr "Готово — база данных и файлы обновлены до последней версии :)"
 
 #: var/www/common.php:203
 msgid "Copy:"
-msgstr ""
+msgstr "Копировать:"
 
 #: var/www/common.php:814
 msgid "Invalid CSRF token, please try again."
-msgstr ""
+msgstr "Недействительный токен CSRF. Пожалуйста, попробуйте ещё раз."
 
 #: var/www/common.php:836
 msgid "No Connection to MySQL database!"
-msgstr ""
+msgstr "Нет подключения к базе данных MySQL!"
 
 #: var/www/common.php:1084
 #, php-format
 msgid "Logged in as %s"
-msgstr ""
+msgstr "Выполнен вход как %s"
 
 #: var/www/common.php:1090
 msgid "FileManager"
-msgstr ""
+msgstr "Файловый менеджер"
 
 #: var/www/common.php:1091
 msgid "Delete account"
-msgstr ""
+msgstr "Удалить аккаунт"
